@@ -17,7 +17,7 @@ Route::view('/home', ['data' => 'value']); // With parameters
 [Короткая документация маршрутов в Laravel](https://github.com/piotr-jura-udemy/laravel-cheat-sheet/blob/master/docs/0002-routes-views.md)
 
 В выполненном примере для задания маршрутов используется замыкание и второй, ранее не описанный способ. Этот способ подразумевает использование **контроллеров**. Контроллер выступает в качестве альтернативы замыканиям и содержит в себе логику приложения.
-Пример:
+Пример метода контроллера для страницы отчисления студента:
 ```php
 public function expel(Request $request) {
     $student = $request->query('student');
